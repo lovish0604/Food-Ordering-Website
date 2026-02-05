@@ -1,0 +1,144 @@
+body{
+
+  background-image: url("https://t4.ftcdn.net/jpg/02/94/21/87/360_F_294218701_se4mQtVmQoPnG4UX7J8PjvTzn8yeWyqF.jpg"),linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75));
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  position: relative;
+  background-position: center;
+  height: auto;
+  width: auto;
+}
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: inherit;
+  background-size: inherit;
+  background-attachment: inherit;
+  background-repeat: inherit;
+  filter: blur(3px);
+  z-index: -1;
+}
+
+header .logo{
+  font-size: 35px;
+  font-weight: bold;
+  color: #fff;
+  padding: 13px;
+}
+
+header nav{
+  /* background-color: rgba(0, 0, 0, 0.2); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  margin: auto;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  /* font-size: ; */
+}
+
+header nav ul li {
+  margin-left: 40px;
+}
+
+header nav ul li a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.Container{
+    display: flex ;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    /* height: 100vh; */
+    text-align: center;
+    margin-left: 100px;
+}
+
+.form-Container form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-Container h2{
+  color: #333;
+  justify-content: center;
+  font-size: 30px;
+}
+  
+.form-Container input{
+width: 250px;
+padding: 10px;
+margin-bottom: 10px;
+border-radius: 18px;
+border: 1px solid #ccc;
+}
+
+#SignUp-form{
+  width: 400px;
+  border-radius: 20px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(239, 9, 9, 0.1);
+  /* text-align: center; */
+  position: relative;
+  margin-left: 20px;
+  margin-bottom: 60px;
+  transition: transform 0.3s ease-in-out;
+}
+.form-Container button{
+  width: 100px;
+  height: 40px;
+  padding: 10px;
+  border-radius:35px;
+  background-color: #f47920;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.form-Container button:active{
+  transform: translate3d(3px);
+  box-shadow: 0 2px 5px #f47920;
+}
+
+.SignUp-form{
+  transform: translateX(400px);
+}
+
+.Social-Login img{
+  width: 40px;
+  height: 40px;
+  margin: 10px;
+  background-color: #B7410E;
+}
+
+.Social-Login img:hover{
+  transition: 1.4s;
+  transform: scale(1.1);
+  z-index: 2;
+  
+}
+
+.orange-link{
+  color: #B7410E;
+  text-decoration: none;
+}
+
+.orange-link:hover{
+  color: orange;
+}

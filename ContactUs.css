@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+body, html {
+    height: 70%;
+    margin: 0;
+}
+body{
+    
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/031/097/873/small_2x/top-view-vegetables-on-blue-background-vegetarian-organic-food-banner-created-by-ai-tools-photo.jpg");
+    background-position: center;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+header .logo {
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+}
+
+header ul li {
+    margin-left: 35px;
+}
+
+header ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    margin-left: 5px;
+}
+header ul li a:hover {
+    color: yellow;
+}
+
+.Container{
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    width: 500px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 600px;
+    text-align: center;
+    padding: 60px;
+    border-radius: 10px;
+}
+.Container #contact form input{
+    width: 250px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.Container h2 {
+    margin-bottom: 32px;
+    color: black;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#contact form textarea {
+    width: 400px;
+    padding: 10px;
+    margin-left: 34px;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+}
+
+#contact form button {
+    background-color: rgb(253, 98, 8);
+    color: #fff;
+    padding: 11px;
+    text-align: center;
+    border: none;
+    height: 45px;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+#contact form button:active{
+    transform: translate3d(3px);
+    box-shadow: 0 2px 5px #f47920;
+}
